@@ -1,1 +1,113 @@
 
+
+
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.work-sans-font {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* shared part */
+.display-flex{
+    display: flex;
+}
+
+.dark-1{
+    color: #131313;
+}
+
+.dark-2{
+    color: #424242;
+}
+
+.dark-3{
+    color: #727272;
+}
+
+.primary-btn{
+    height: 64px;
+    width: 180px;
+    border: none;
+    color: #ffff;
+    background-color: #ff900e;
+    padding: 20px 25px;
+    font-size: 1.25rem;
+}
+
+/* header part */
+#header{
+    width: 1920px;
+    margin: 2px solid red;
+    /* margin: 0 auto; */
+    background-color: rgba(255,144,14,0.1);
+}
+
+.nav-hero{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+#header nav{
+    border: 2px solid red;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2px solid red;
+    margin-bottom: 100px;
+}
+
+.nav-menu-link{
+    list-style: none;
+    /* justify-content: space-between; */
+    gap: 30px;
+}
+
+.nav-menu-link a{
+    text-decoration: none;
+}
+
+.brand{
+    font-size: 2.8rem;
+    font-weight: bold;
+}
+
+
+.hero-tag{
+    max-width: 860px;
+    margin: 0 auto;
+    text-align: center;
+    border: 2px solid rebeccapurple;
+}
+
+.hero-tag h1{
+    font-size: 4rem;
+    font-weight: bold;
+
+}
+
+.hero-part p{
+    font-size: 1.12rem;
+    font-weight: regular;
+    line-height: 1.6rem;
+    margin-top: 32px;
+    margin-bottom: 32px;
+}
+
+.hero-part{
+    
+}
+
+.hero-part img{
+    width: 100%;
+    margin-top: 32px;
+}
+
